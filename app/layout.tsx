@@ -18,7 +18,7 @@ export default function RootLayout({
     <html lang="en">
       <body className="min-h-screen bg-gray-50 text-gray-900">
 
-        {/* Navigation Bar */}
+        {}
         <nav className="bg-blue-600 text-white p-4 shadow-md">
           <div className="max-w-5xl mx-auto flex items-center justify-between">
             <h2 className="text-xl font-bold">
@@ -41,10 +41,10 @@ export default function RootLayout({
           </div>
         </nav>
 
-        {/* Page Content */}
+        {}
         {children}
 
-        {/* Footer */}
+        {}
         <footer className="bg-gray-800 text-white text-center p-4 mt-10">
           <p>
             © 2026 My Personal Website. All rights reserved.

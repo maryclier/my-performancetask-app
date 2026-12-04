@@ -18,6 +18,16 @@ const projects = [
     name: "Student Management System",
     description: "A system for managing student records.",
   },
+  {
+    id: 4,
+    name: "mini library app",
+    description: "A system for managing student records.",
+  },
+  {
+    id: 5,
+    name: "Student Management System",
+    description: "A system for managing student records.",
+  },
 ];
 
 export default function ProjectsPage() {
